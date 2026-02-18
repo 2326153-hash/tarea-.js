@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tarea Clase 1 Semana 6</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin:40px;
+    }
+    h1{
+        margin-bottom:30px;
+    }
+    section{
+        margin-bottom:40px;
+        padding-bottom:20px;
+        border-bottom:1px solid #999;
+    }
+    input{
+        padding:5px;
+        margin-top:10px;
+    }
+    #caja{
+        width:250px;
+        height:120px;
+        background:#f3e79b;
+        padding:15px;
+        border:1px solid #555;
+        margin-top:10px;
+        transition:0.3s;
+    }
+    #caja:hover{
+        background:#ffd966;
+        transform:scale(1.05);
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Tarea Clase 1 Semana 6</h1>
+
+<!-- EJERCICIO 1 -->
+<section>
+    <h2>Ejercicio 1</h2>
+    <input type="text" id="nombre1" placeholder="Escribe tu nombre">
+    <p id="texto1"></p>
+</section>
+
+<!-- EJERCICIO 2 -->
+<section>
+    <h2>Ejercicio 2</h2>
+    <input type="text" id="nombre2" placeholder="Escribe tu nombre">
+    <p id="texto2"></p>
+</section>
+
+<!-- EJERCICIO 3 -->
+<section>
+    <h2>Ejercicio 3</h2>
+    <div id="caja">Pasa al mouse por encima de este div</div>
+</section>
+
+<script>
+    // EJERCICIO 1
+    const input1 = document.getElementById("nombre1");
+    const texto1 = document.getElementById("texto1");
+
+    input1.addEventListener("input", function(){
+        texto1.textContent = input1.value;
+    });
+
+    // EJERCICIO 2 (mensaje modificado)
+    const input2 = document.getElementById("nombre2");
+    const texto2 = document.getElementById("texto2");
+
+    input2.addEventListener("input", function(){
+        texto2.textContent = "Hola " + input2.value + ", bienvenido 🙂";
+    });
+</script>
+<script>
+const caja = document.getElementById("caja");
+
+caja.addEventListener("mouseover", function(){
+    caja.style.background = "orange";
+});
+
+caja.addEventListener("mouseout", function(){
+    caja.style.background = "#f3e79b";
+});
+</script>
+
+</body>
+</html>
